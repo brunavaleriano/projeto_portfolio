@@ -1,0 +1,19 @@
+{% extends "core/base.html" %}
+
+{% block title %}Contato{% endblock %}
+
+{% block header_title %}Contato{% endblock %}
+
+{% block content %}
+
+<div class="secao">
+    <h3>Informações de Contato</h3>
+
+    <ul>
+        <li><strong>Email:</strong> {{ pessoal.email }}</li>
+        <li><strong>GitHub:</strong> {{ pessoal.git }}</li>
+        <li><strong>LinkedIn:</strong> {{ pessoal.linkedin }}</li>
+    </ul>
+</div>
+
+{% endblock %}
